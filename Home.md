@@ -20,7 +20,9 @@ Per inizializzare il socket in un server si utilizzano il datagramSocket e il da
 Per inizializzare il socket in un client si utilizzano il datagramPacket e il datagramSocket. Con il datagramPacket si inizializza il pacchetto che poi si inserirà nella memoria; con il datagramSocket invece si specifica la porta e l'indirizzo del server. Il socket verrà utilizzato sia per l'invio sia per la ricezione. Il sistema operativo darà una porta al client che rimarrà in ascolto. 
 
 **DIFFERENZA TRA CLIENTECHO E CLIENTCHAT** : 
-Il _CLIENTECHO _ prima manda il pacchetto e poi si mette in ascolto; il _CLIENTCHAT _ può mettersi in ascolto senza avere il bisogno di mandare un pacchetto; quando si mette in ascolto nel codice si una la riga di comando : **socket.receive();**
+Il _CLIENTECHO_ prima manda il pacchetto e poi si mette in ascolto; il _CLIENTCHAT_ può mettersi in ascolto senza avere il bisogno di mandare un pacchetto; quando si mette in ascolto nel codice si utilizza la riga di comando : **socket.receive();** ,e poi si mette in attesa fino a quando non riceve un pacchetto, una volta che riceve si mette nuovamente in ascolto;invece quando deve mandare un pacchetto si usa : **socket.send();** .
+
+
 
 
 
