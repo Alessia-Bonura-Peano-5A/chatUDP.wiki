@@ -24,6 +24,8 @@ Per inizializzare il socket in un client si utilizzano il datagramPacket e il da
 Il _CLIENTECHO_ prima manda il pacchetto e poi si mette in ascolto; il _CLIENTCHAT_ può mettersi in ascolto senza avere il bisogno di mandare un pacchetto; quando si mette in ascolto nel codice si utilizza la riga di comando : **socket.receive();** ,e poi si mette in attesa fino a quando non riceve un pacchetto, una volta che riceve si mette nuovamente in ascolto;invece quando deve mandare un pacchetto si usa : **socket.send();** .
 
 
+**MODIFICHE APPORTATE NEL PROGRAMMA** :
 
+* _CREARE 3 CLIENT, COLLEGATI AD UN SERVER_ .
 
 
