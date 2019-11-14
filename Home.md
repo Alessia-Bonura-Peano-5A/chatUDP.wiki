@@ -17,8 +17,10 @@ Il th invia passa come argomento :il socket, l'indirizzo IP e la porta e invia i
 Nella classe Invia si implementa Runnable, si scrive su video promt il messaggio da inviare e lo leggo da tastiera. Si trasforma la stringa in un array di byte; si costruisce il pacchetto e si spedisce; invece nella classe Riceve si implementa Runnable, si crea un costruttore che renda accessibile il socket all'interno della classe, si definisce il buffer, si crea il pacchetto da spedire e si utilizza il ciclo while con la condizione di rimanere in ascolto fino a quando il th non viene interrotto. Dopo che il th viene interrotto, si converte il messaggio in una stringa e si scrive su schermo.
 
 Per inizializzare il socket in un server si utilizzano il datagramSocket e il datagramPacket. Il primo si utilizza per creare un socket che ascolta, specificando la porta ,la quale indicherà al sistema operativo che programma usare per mandare il pacchetto. Il secondo, invece, ha nella memoria uno spazio per il pacchetto,perciò inizializzando il pacchetto verrà poi inserito nella RAM.
-Per inizializzare il socket in un client si utilizzano il datagramPacket e il datagramSocket. Con il datagramPacket si inizializza il pacchetto che poi si inserirà nella memoria; con il datagramPacket invece si specifica la porta e l'indirizzo del server. Il socket verrà utilizzato sia per l'invia sia per la ricezione. Il sistema operativo darà una porta al client che rimarrà in ascolto. 
+Per inizializzare il socket in un client si utilizzano il datagramPacket e il datagramSocket. Con il datagramPacket si inizializza il pacchetto che poi si inserirà nella memoria; con il datagramSocket invece si specifica la porta e l'indirizzo del server. Il socket verrà utilizzato sia per l'invio sia per la ricezione. Il sistema operativo darà una porta al client che rimarrà in ascolto. 
 
+**DIFFERENZA TRA CLIENTECHO E CLIENTCHAT** : 
+Il _CLIENTECHO _ prima manda il pacchetto e poi si mette in ascolto; il _CLIENTCHAT _ può mettersi in ascolto senza avere il bisogno di mandare un pacchetto; quando si mette in ascolto nel codice si una la riga di comando : **socket.receive();**
 
 
 
