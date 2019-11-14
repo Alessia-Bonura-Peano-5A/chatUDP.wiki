@@ -26,6 +26,6 @@ Il _CLIENTECHO_ prima manda il pacchetto e poi si mette in ascolto; il _CLIENTCH
 
 **MODIFICHE APPORTATE NEL PROGRAMMA** :
 
-* _CREARE 3 CLIENT, COLLEGATI AD UN SERVER_ .
+*
 
 
