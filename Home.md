@@ -30,7 +30,8 @@ Il _CLIENTECHO_ prima manda il pacchetto e poi si mette in ascolto; il _CLIENTCH
 * **Aggiungere un'interfaccia grafica per rendere la chat più più semplice da utilizzare.**
 * **Inviare gli ultimi 10 messaggi presenti in chat a ciascun nuovo client che si connette al server**
 
-
+Nella prima modifica si aggiunge nella classe ReceiveFromServerAndPrint la riga di comando: System.out.println(user_name + " : " + received); per l'inserimento dell'username. 
+Nella seconda modifica, invece si aggiunge una classe GUI nella quale si inseriscono i bottoni, TextField, TextArea, ScrollPane, dei menù. In questa classe si inseriscono dei metodi il quale faranno inserire l'username, il messaggio da mandare al server. 
 
 
 
