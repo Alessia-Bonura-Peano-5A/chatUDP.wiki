@@ -26,7 +26,10 @@ Il _CLIENTECHO_ prima manda il pacchetto e poi si mette in ascolto; il _CLIENTCH
 
 **MODIFICHE APPORTATE NEL PROGRAMMA** :
 
-* **MODIFICARE IL CLIENT PER CHIEDERE ALL'UTENTE UN "USERNAME" AFFINCHE' POSSA INVIARE AL SERVER L'USERNAME E I MESSAGGI.**
+* **l'utente aggiungere il proprio username una volta stabilita la connessione al server, in modo da essere identificato dagli altri utenti che si collegheranno.**
+* **Aggiungere un'interfaccia grafica per rendere la chat più più semplice da utilizzare.**
+* **Inviare gli ultimi 10 messaggi presenti in chat a ciascun nuovo client che si connette al server**
+
 
 
 
